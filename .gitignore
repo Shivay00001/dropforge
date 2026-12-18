@@ -1,0 +1,13 @@
+/target
+**/*.pyc
+**/__pycache__/
+.pytest_cache/
+*.egg-info/
+/datasets/
+/models/
+/tokenizers/
+/adapters/
+/checkpoints/
+/pipelines/
+/runs/
+.DS_Store

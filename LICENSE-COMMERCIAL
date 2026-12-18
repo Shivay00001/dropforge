@@ -1,0 +1,30 @@
+DropForge Commercial Enterprise License Agreement
+=================================================
+
+Copyright (c) 2026 Shivay00001 / DropForge AI. All Rights Reserved.
+
+1. Commercial Subscription & Enterprise Grant
+   Upon execution of a valid Commercial Subscription or Enterprise Order Form
+   with Licensor (Shivay00001 / DropForge AI), Licensor grants Customer a
+   non-exclusive, worldwide, non-sublicensable license during the active
+   subscription term to deploy, fine-tune models with, orchestrate, and
+   operate DropForge in proprietary on-premise, air-gapped, or cloud
+   environments.
+
+2. Generated Artifacts Ownership
+   Models, tokenizers, LoRA adapters, `.safetensors`, and `.gguf` weights
+   trained or fine-tuned by Customer using Customer's proprietary datasets
+   remain the exclusive intellectual property of Customer.
+
+3. Enterprise Support & SLAs
+   Commercial licensees receive SLA-backed engineering support, custom
+   Rust/CUDA/ARM64 kernel optimization, security advisories, and
+   compliance attestation packages as specified in the Order Form.
+
+4. Proprietary Source Protection
+   Source code access is governed strictly by this Commercial License.
+   No Apache-2.0, MIT, GPL, or other open-source rights are conferred.
+
+5. Licensing Inquiries
+   To obtain a production or OEM commercial license, contact the
+   repository owner (github.com/Shivay00001).
